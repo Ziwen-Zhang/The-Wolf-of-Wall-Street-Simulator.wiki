@@ -2,6 +2,10 @@
 
 ### Landing Page
  - Uppon logging in, user should see a chart of their investing history and their buying power.
+ - at the top of the page there'll be navigation bar
+   - a searchbar at the center
+   - user icon at the right, a message icon will at the right of the icon
+   - uppon click on the message icon, a modal will popup and show all the notifications
  - on the leftside there will be a side bar that has watchlist and stocks
 
 ### Stocks
