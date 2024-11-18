@@ -3,6 +3,7 @@
 ### Landing Page
 - Upon logging in, the user should see:
   - A chart of their investing history and their buying power.
+  - A transaction history
   - At the top of the page, there will be a **navigation bar**:
     - A **search bar** in the center.
     - A **user icon** on the right, with a **message icon** to the right of the user icon.
