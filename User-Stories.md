@@ -6,11 +6,9 @@
   - A transaction history
   - At the top of the page, there will be a **navigation bar**:
     - A **search bar** in the center.
-    - A **user icon** on the right, with a **message icon** to the right of the user icon.
+    - A **user icon** on the right, with a **message icon** to the left of the user icon.
     - Upon clicking the **message icon**, a modal will pop up showing all notifications.
-  - On the left side, there will be a **sidebar** that includes:
-    - **Watchlist**
-    - **Stocks**
+  - On the left of the message icon, there will be **Watchlist** and **Stocks** icon
 
 ---
 
@@ -36,8 +34,15 @@
 ---
 
 ### Watchlist
-- Upon clicking on the **Watchlist** tab:
-  - All saved stocks will be displayed in a similar layout to the All Stocks page.
+- Upon clicking on the **Watchlist** icon:
+  - All saved stocks will be displayed in a list of rows.
+  - each row will include
+    - current price
+    - Highest price Today
+    - Lowest price Today
+    - Your number of shares(if the user has)
+    - your price when purchased
+    - Total worth
+    - Total Earning
   - Clicking on one of the stocks will open its **Stock Detail Page**.
-    - The detail page is identical to the All Stocks page but includes an additional option:
-      - Below the trade form, users can set a **notification** to alert them when the stock hits a specific price.
+    - The detail page is identical to the All Stocks page but includes a Watchlist inicator above the Stock names on the left sidebar
