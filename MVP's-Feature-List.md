@@ -1,3 +1,7 @@
+### Landing Page
+1. All User can login or sign up
+2. After logging in, the user should see a list a stocks
+
 ### MVP's Feature List
 
 
