@@ -1,8 +1,8 @@
 ## User Stories
 
 ### Landing Page
- <li> Uppon logging in, user should see a chart of their investing history and their buying power.
- <li> on the leftside there will be a side bar that has watchlist and stocks
+ - Uppon logging in, user should see a chart of their investing history and their buying power.
+ - on the leftside there will be a side bar that has watchlist and stocks
 
 ### Stocks
  - uppon click on the watchlist, all the stocks' names and price will shown on the left side, click on one of them will render a stock detail page
@@ -10,4 +10,4 @@
  - on the right side of the detail page, there'll be a form where you can fill to buy/trade stocks
    - number of shares, buy/sell are required in the form
    - limit price is optional(make the trade when the price hits the user's desire price)
- - a button for watch
+ - an ``add to watchlist`` button will be next to the stock's name
