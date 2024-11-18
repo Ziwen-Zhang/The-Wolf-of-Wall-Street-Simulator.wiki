@@ -8,7 +8,7 @@
 ![User profile page](https://github.com/user-attachments/assets/22e50170-8cb5-4930-be95-3a08ca906f22)
 
 # Stock Detail page
-![Regular Stock page](https://github.com/user-attachments/assets/7fed03e8-64b2-491c-b998-a403193759e8)
+![Regular Stock page](https://github.com/user-attachments/assets/7244af05-a4b4-4285-83ba-733c678353f8)
 
 
 # user profile page
@@ -18,5 +18,6 @@
 ![User Watchlist Page](https://github.com/user-attachments/assets/fda43d52-3146-4987-b65d-67af6982a1db)
 
 # Click on a stock in watchlist sheet
-![Watchlist Wireframe](https://github.com/user-attachments/assets/254a6a41-92a9-43fc-a4c1-950c2ba8a5ed)
+![Watchlist Wireframe](https://github.com/user-attachments/assets/06d9d6da-a7f3-4a4d-84ac-e4eb6a5ea2bc)
+
 
