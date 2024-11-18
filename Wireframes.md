@@ -4,7 +4,7 @@
 # Stock Detail page (no user)
 ![No user Stock page](https://github.com/user-attachments/assets/6960d228-8b79-4b3e-9970-c8bd44cbc917)
 
-# After Logged in / Click on Webpage title
+# Homepage After Logged in
 ![User profile page](https://github.com/user-attachments/assets/22e50170-8cb5-4930-be95-3a08ca906f22)
 
 # Stock Detail page
